@@ -1,0 +1,29 @@
+{
+    "raw_lines": [
+        "John Doe",
+        "Date",
+        "~Oe+-25,2023",
+        "123 Maple Street",
+        "Springfield, IL 62704",
+        "Pay to the",
+        "Jane Smith_",
+        "1,250.00",
+        "Order of",
+        "One_Thousand",
+        "Hundred",
+        "andOQL1OQ",
+        "Dollar",
+        "John Doe",
+        "Memo",
+        "Rent_",
+        "MP",
+        "1:123456789 |: 987654321 Il",
+        "1001",
+        "Iwo",
+        "Eifty"
+    ],
+    "likely_amount": "1,250.00",
+    "likely_date": null,
+    "likely_payee": "One_Thousand",
+    "likely_payer": null
+}

@@ -1,0 +1,50 @@
+{
+    "download1.png": {
+        "raw_response": "**Check Details**\n\n* **Payer**: City Water Company\n* **Date**: June 1, 2023\n* **Amount (Numeric)**: $117.73\n* **Amount (Written)**: One Hundred Seventeen and 73/100\n* **Payee**: Not specified (no \"Pay to the order of\" line)\n* **Memo**: Not specified (no memo line)\n\n**Verification**: mismatch (amount numeric and written do not match)\n\n**JSON Response**\n```json\n{\n  \"payer\": \"City Water Company\",\n  \"date\": \"June 1, 2023\",\n  \"amount\": \"117.73\",\n  \"written_amount\": \"One Hundred Seventeen and 73/100\",\n  \"payee\": \"Not specified\",\n  \"memo\": \"Not specified\",\n  \"verification\": \"mismatch\"\n}\n```",
+        "payer": "City Water Company",
+        "date": "June 1, 2023",
+        "amount": "117.73",
+        "written_amount": "One Hundred Seventeen and 73/100",
+        "payee": "Not specified",
+        "memo": "Not specified"
+    },
+    "download2.jfif": {
+        "raw_response": "**Check Details**\n\n* **Payer**: Home Plumbing Services\n* **Date**: 10/13/2023\n* **Amount (Numeric)**: $375.00\n* **Amount (Written)**: Three hundred seventy-five and 00/100\n* **Payee**: John Q. Public\n* **Memo**: None\n\n**Verification**: The numeric and written amounts match.\n\n**JSON Output**\n\n{\n  \"payer\": \"Home Plumbing Services\",\n  \"date\": \"10/13/2023\",\n  \"amount\": \"375.00\",\n  \"written_amount\": \"Three hundred seventy-five and 00/100\",\n  \"payee\": \"John Q. Public\",\n  \"memo\": \"None\",\n  \"verification\": \"match\"\n}",
+        "payer": "Home Plumbing Services",
+        "date": "10/13/2023",
+        "amount": "375.00",
+        "written_amount": "Three hundred seventy-five and 00/100",
+        "payee": "John Q. Public",
+        "memo": "None"
+    },
+    "download4.png": {
+        "raw_response": "**Bank Check Image Analysis**\n\n**Payer:** Brett's Shoes & Vanity Fair\n**Date:** October 25th (no year specified)\n**Amount (Numeric):** $2,849.53\n**Amount (Written):** Two thousand eight hundred forty-nine dollars and fifty-three cents\n**Payee:** L.A. Star, Inc.\n**Memo:** None provided\n\n**Verification:** The numeric and written amounts match, indicating a correct representation of the transaction.\n\n**JSON Output:**\n```json\n{\n  \"payer\": \"Brett's Shoes & Vanity Fair\",\n  \"date\": \"Oct 25\",\n  \"amount\": 2849.53,\n  \"written_amount\": \"Two thousand eight hundred forty-nine dollars and fifty-three cents\",\n  \"payee\": \"L.A. Star, Inc.\",\n  \"memo\": \"None\",\n  \"verification\": \"match\"\n}\n```",
+        "payer": "Brett's Shoes & Vanity Fair",
+        "date": "Oct 25",
+        "amount": 2849.53,
+        "written_amount": "Two thousand eight hundred forty-nine dollars and fifty-three cents",
+        "payee": "L.A. Star, Inc.",
+        "memo": "None"
+    },
+    "download5.jfif": {
+        "raw_response": "The bank check image shows the following information:\n\n*   Payer: Sean P. Kane\n*   Date: August 18, 2004\n*   Amount (numeric): $10.00\n*   Amount (written): Ten dollars and no/100\n*   Payee: The Cable Company\n*   Memo: Cable bill\n\nThe verification is a match, as the numeric and written amounts are the same.\n\nHere is the JSON output:\n\n{\n    \"payer\": \"Sean P. Kane\",\n    \"date\": \"8/18/04\",\n    \"amount\": \"$10.00\",\n    \"written_amount\": \"Ten dollars and no/100\",\n    \"payee\": \"The Cable Company\",\n    \"memo\": \"Cable bill\",\n    \"verification\": \"match\"\n}",
+        "payer": "Sean P. Kane",
+        "date": "8/18/04",
+        "amount": "$10.00",
+        "written_amount": "Ten dollars and no/100",
+        "payee": "The Cable Company",
+        "memo": "Cable bill"
+    },
+    "images3.jfif": {
+        "raw_response": "**Bank Check Details**\n\n* **Payer:** Tinker Bell\n* **Date:** July 22, 2023\n* **Amount (Numeric):** $250.00\n* **Amount (Written):** Two hundred fifty dollars\n* **Payee:** Captain Hook\n* **Memo:** Medical bills\n\n**Verification:** The amount written and the amount numeric match."
+    },
+    "sample_check.png": {
+        "raw_response": "{\n      \"payer\": \"John Doe\",\n      \"date\": \"Oct 25, 2023\",\n      \"amount\": \"1250.00\",\n      \"written_amount\": \"$1,250.00\",\n      \"payee\": \"Jane Smith\",\n      \"memo\": \"Rent\",\n      \"verification\": \"match\"\n    }",
+        "payer": "John Doe",
+        "date": "Oct 25, 2023",
+        "amount": "1250.00",
+        "written_amount": "$1,250.00",
+        "payee": "Jane Smith",
+        "memo": "Rent"
+    }
+}
